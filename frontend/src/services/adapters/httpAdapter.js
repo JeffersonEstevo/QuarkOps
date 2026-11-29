@@ -255,18 +255,31 @@ export const httpAdapter = {
     return mapPost(await request(`/posts/${id}/`));
   },
 
-  async createArticle(payload) {
+    async createArticle(payload) {
+    // Traduzindo camelCase (frontend) para snake_case (backend)
+    const body = {
+      ...payload,
+      read_time: payload.readTime,
+    };
+    delete body.readTime; // Remove o campo antigo para não enviar lixo
+
     const data = await fetchWithAuth('/posts/', {
       method: 'POST',
-      body: JSON.stringify(payload),
+      body: JSON.stringify(body),
     });
     return mapPost(data);
   },
 
   async updateArticle(id, payload) {
+    const body = {
+      ...payload,
+      read_time: payload.readTime,
+    };
+    delete body.readTime;
+
     const data = await fetchWithAuth(`/posts/${id}/`, {
       method: 'PUT',
-      body: JSON.stringify(payload),
+      body: JSON.stringify(body),
     });
     return mapPost(data);
   },

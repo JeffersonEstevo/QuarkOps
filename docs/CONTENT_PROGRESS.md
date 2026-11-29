@@ -44,15 +44,15 @@ Este documento rastreia a atualização dos conteúdos da trilha de Python para 
 ## 📌 Módulo 3: Programação Orientada a Objetos (POO)
 *Foco: Classes, Herança, Encapsulamento, Dunder Methods e Composição.*
 
-- [ ] **Aula 11:** Introdução à POO: Classes, Instâncias, Atributos de Instância e de Classe
+- [x] **Aula 11:** Introdução à POO: Classes, Instâncias, Atributos de Instância e de Classe
   * *Foco da melhoria:* O que é `self`, a diferença de atributos mutáveis na classe vs instância, métodos `@classmethod` e `@staticmethod`.
-- [ ] **Aula 12:** Pilares da POO: Herança, Sobrescrita de Métodos e Polimorfismo
+- [x] **Aula 12:** Pilares da POO: Herança, Sobrescrita de Métodos e Polimorfismo
   * *Foco da melhoria:* Uso do `super()`, MRO (Method Resolution Order), o perigo da herança excessiva.
-- [ ] **Aula 13:** Encapsulamento: Atributos Privados, Getters, Setters e `@property`
+- [x] **Aula 13:** Encapsulamento: Atributos Privados, Getters, Setters e `@property`
   * *Foco da melhoria:* Convenção `_` e `__` (name mangling), por que usar `@property` em vez de getters/setters tradicionais.
-- [ ] **Aula 14:** Métodos Especiais (Dunder Methods)
+- [x] **Aula 14:** Métodos Especiais (Dunder Methods)
   * *Foco da melhoria:* `__str__` vs `__repr__`, sobrecarga de operadores (`__add__`, `__eq__`), como fazer objetos se comportarem como listas.
-- [ ] **Aula 15:** Composição vs Herança
+- [x] **Aula 15:** Composição vs Herança
   * *Foco da melhoria:* O problema do gorila com bananas, por que a composição é preferível em sistemas complexos.
 
 ---
