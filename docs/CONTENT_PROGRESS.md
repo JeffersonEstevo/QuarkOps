@@ -60,15 +60,15 @@ Este documento rastreia a atualização dos conteúdos da trilha de Python para 
 ## 📌 Módulo 4: Python Avançado e Funcional
 *Foco: Iteradores, Geradores, Decoradores, Context Managers, Type Hints e Arquivos.*
 
-- [ ] **Aula 16:** Iteradores e Geradores: O protocolo de iteração e `yield`
+- [x] **Aula 16:** Iteradores e Geradores: O protocolo de iteração e `yield`
   * *Foco da melhoria:* Lazy evaluation, economia de memória, a diferença entre `return` e `yield`, `Generator Expressions`.
-- [ ] **Aula 17:** Decoradores
+- [x] **Aula 17:** Decoradores
   * *Foco da melhoria:* Closures na prática, `functools.wraps`, decoradores com parâmetros, casos de uso (logs, cache, autenticação).
-- [ ] **Aula 18:** Gerenciadores de Contexto (`with`)
+- [x] **Aula 18:** Gerenciadores de Contexto (`with`)
   * *Foco da melhoria:* Protocolo `__enter__`/`__exit__`, o módulo `contextlib`, quando criar o seu próprio gerenciador.
-- [ ] **Aula 19:** Type Hints
+- [x] **Aula 19:** Type Hints
   * *Foco da melhoria:* `typing` (List, Dict, Optional), `mypy`, como tipagem estática ajuda em equipes grandes.
-- [ ] **Aula 20:** Manipulação de Arquivos (JSON, CSV)
+- [x] **Aula 20:** Manipulação de Arquivos (JSON, CSV)
   * *Foco da melhoria:* `encoding='utf-8'`, diferença de `json.dump` vs `json.dumps`, `DictReader` e `DictWriter` do CSV.
 
 ---
