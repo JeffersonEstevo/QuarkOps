@@ -76,15 +76,15 @@ Este documento rastreia a atualização dos conteúdos da trilha de Python para 
 ## 📌 Módulo 5: Qualidade de Código e Engenharia (Sênior)
 *Foco: Testes, Pacotes, Assincronismo, GIL, Linters.*
 
-- [ ] **Aula 21:** Testes Unitários com `pytest`
+- [x] **Aula 21:** Testes Unitários com `pytest`
   * *Foco da melhoria:* `assert` do pytest vs unittest, Fixtures, Mocks, cobertura de testes (coverage).
-- [ ] **Aula 22:** Gerenciamento de Pacotes (Poetry vs uv)
+- [x] **Aula 22:** Gerenciamento de Pacotes (Poetry vs uv)
   * *Foco da melhoria:* `pyproject.toml`, lockfiles, resolução de dependências, vantagens do uv.
-- [ ] **Aula 23:** Concorrência Assíncrona (`asyncio`)
+- [x] **Aula 23:** Concorrência Assíncrona (`asyncio`)
   * *Foco da melhoria:* Event Loop, `async/await`, I/O Bound vs CPU Bound, quando *não* usar asyncio.
-- [ ] **Aula 24:** Threads, Processos e o GIL
+- [x] **Aula 24:** Threads, Processos e o GIL
   * *Foco da melhoria:* O que é o GIL, quando usar threads (I/O), quando usar multiprocessing (CPU), o futuro sem GIL (PEP 703).
-- [ ] **Aula 25:** PEP 8, Ruff e Black
+- [x] **Aula 25:** PEP 8, Ruff e Black
   * *Foco da melhoria:* Legibilidade, Black como formatador sem discussão, Ruff como linter supersônico.
 
 ---
