@@ -92,15 +92,15 @@ Este documento rastreia a atualização dos conteúdos da trilha de Python para 
 ## 📌 Módulo 6: Engenharia Aplicada, Bancos e Docker
 *Foco: `collections`, `datetime`, FastAPI, SQLAlchemy, Docker.*
 
-- [ ] **Aula 26:** `collections` e `itertools`
+- [x] **Aula 26:** `collections` e `itertools`
   * *Foco da melhoria:* `deque` (complexidade O(1) nas pontas), `Counter` (contagem), `defaultdict`, `groupby`.
-- [ ] **Aula 27:** `datetime` e `zoneinfo`
+- [x] **Aula 27:** `datetime` e `zoneinfo`
   * *Foco da melhoria:* Armadilha das datas *naive* vs *aware*, armazenamento em UTC, conversão de fuso horário.
-- [ ] **Aula 28:** FastAPI e Pydantic
+- [x] **Aula 28:** FastAPI e Pydantic
   * *Foco da melhoria:* Validação de tipos com Pydantic, documentação automática (Swagger), performance assíncrona.
-- [ ] **Aula 29:** SQLAlchemy e Alembic
+- [x] **Aula 29:** SQLAlchemy e Alembic
   * *Foco da melhoria:* ORM vs Core, sessões e transações, o papel do Alembic nas migrações de banco.
-- [ ] **Aula 30:** Docker para Desenvolvedores Python
+- [x] **Aula 30:** Docker para Desenvolvedores Python
   * *Foco da melhoria:* Diferença de imagem e container, o Dockerfile passo a passo, Multi-stage builds.
 
 ---
