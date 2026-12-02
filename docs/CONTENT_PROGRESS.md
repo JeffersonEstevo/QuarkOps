@@ -108,19 +108,19 @@ Este documento rastreia a atualização dos conteúdos da trilha de Python para 
 ## 📌 Módulo 7: Ciência da Computação Aplicada
 *Foco: Memória, Big O, Estruturas Lineares, Árvores e Ordenação.*
 
-- [ ] **Aula 31:** Arrays, Memória RAM e Big O
+- [x] **Aula 31:** Arrays, Memória RAM e Big O
   * *Foco da melhoria:* Alocação contígua, notação Big O, complexidade de tempo e espaço.
-- [ ] **Aula 32:** Pilhas, Filas e Deques
+- [x] **Aula 32:** Pilhas, Filas e Deques
   * *Foco da melhoria:* LIFO (Stacks) e FIFO (Queues), aplicações (Ctrl+Z, filas de impressão).
-- [ ] **Aula 33:** Listas Encadeadas
+- [x] **Aula 33:** Listas Encadeadas
   * *Foco da melhoria:* Ponteiros (referências), alocação dinâmica, listas simples vs duplas.
-- [ ] **Aula 34:** Árvores Binárias de Busca (BST) e AVL
+- [x] **Aula 34:** Árvores Binárias de Busca (BST) e AVL
   * *Foco da melhoria:* Busca O(log n), degeneração da árvore, rotações AVL, percursos (in-order, pre-order).
-- [ ] **Aula 35:** Algoritmos de Busca
+- [x] **Aula 35:** Algoritmos de Busca
   * *Foco da melhoria:* Busca Linear vs Binária, o poder do Hashing O(1).
-- [ ] **Aula 36:** Ordenação Elementar (Bubble, Selection, Insertion)
+- [x] **Aula 36:** Ordenação Elementar (Bubble, Selection, Insertion)
   * *Foco da melhoria:* Como eles funcionam, por que são O(n²), quando usar (listas quase ordenadas).
-- [ ] **Aula 37:** Ordenação Avançada (Merge, Quick, Timsort)
+- [x] **Aula 37:** Ordenação Avançada (Merge, Quick, Timsort)
   * *Foco da melhoria:* Dividir para conquistar, O(n log n), o Timsort como algoritmo nativo do Python.
 
 ---
