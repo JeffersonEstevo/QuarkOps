@@ -128,15 +128,15 @@ Este documento rastreia a atualização dos conteúdos da trilha de Python para 
 ## 📌 Módulo 8: Arquitetura, Segurança e Performance
 *Foco: SOLID, Design Patterns, Segurança, Observabilidade, Alta Performance.*
 
-- [ ] **Aula 38:** Princípios SOLID
+- [x] **Aula 38:** Princípios SOLID
   * *Foco da melhoria:* SRP, OCP, LSP, ISP, DIP com exemplos reais de Python.
-- [ ] **Aula 39:** Design Patterns
+- [x] **Aula 39:** Design Patterns
   * *Foco da melhoria:* Singleton, Factory, Observer, Strategy. Quando usar e quando evitar.
-- [ ] **Aula 40:** Segurança em Python
+- [x] **Aula 40:** Segurança em Python
   * *Foco da melhoria:* Hash de senhas (bcrypt), JWT, OAuth2, gestão de segredos (variáveis de ambiente).
-- [ ] **Aula 41:** Observabilidade
+- [x] **Aula 41:** Observabilidade
   * *Foco da melhoria:* Logging estruturado (JSON), Tracing, Métricas, OpenTelemetry.
-- [ ] **Aula 42:** Alta Performance (Polars, Pandas, Celery)
+- [x] **Aula 42:** Alta Performance (Polars, Pandas, Celery)
   * *Foco da melhoria:* Polars (Rust) vs Pandas, processamento paralelo, tarefas assíncronas com Celery.
 
 ---
