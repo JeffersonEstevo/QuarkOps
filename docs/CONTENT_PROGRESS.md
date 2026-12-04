@@ -144,15 +144,15 @@ Este documento rastreia a atualização dos conteúdos da trilha de Python para 
 ## 📌 Módulo 9: Inteligência Artificial e Machine Learning
 *Foco: Data Science, Scikit-Learn, PyTorch, LLMs, RAG.*
 
-- [ ] **Aula 43:** NumPy, Pandas e Visualização
+- [x] **Aula 43:** NumPy, Pandas e Visualização
   * *Foco da melhoria:* Arrays multidimensionais, DataFrame, visualizações com Seaborn.
-- [ ] **Aula 44:** Machine Learning com Scikit-Learn
+- [x] **Aula 44:** Machine Learning com Scikit-Learn
   * *Foco da melhoria:* Regressão vs Classificação, Overfitting, validação cruzada, métricas de avaliação.
-- [ ] **Aula 45:** Deep Learning com PyTorch
+- [x] **Aula 45:** Deep Learning com PyTorch
   * *Foco da melhoria:* Tensores, GPU, camadas, backpropagation, o ciclo de treinamento.
-- [ ] **Aula 46:** IA Generativa (Hugging Face, LangChain)
+- [x] **Aula 46:** IA Generativa (Hugging Face, LangChain)
   * *Foco da melhoria:* Pipelines de NLP, integração com modelos, LangChain para orquestração.
-- [ ] **Aula 47:** RAG e Fine-Tuning
+- [x] **Aula 47:** RAG e Fine-Tuning
   * *Foco da melhoria:* Bancos vetoriais, embeddings, o fluxo de RAG vs Fine-Tuning.
 
 ---

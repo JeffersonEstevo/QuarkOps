@@ -564,6 +564,112 @@ O Railway está conectado ao repositório do GitHub. Para atualizar a aplicaçã
 
 ---
 
+### 5. Backup do Banco no Railway e Validação no Docker Local
+
+Antes que a conta do Railway expire, exporte o banco PostgreSQL via URL pública (`DATABASE_PUBLIC_URL`) e valide a restauração no ambiente Docker local.
+
+#### 5.1 Gerar arquivo `.sql` a partir do Railway
+
+**Opção A — Via Docker (não exige `pg_dump` instalado no Windows/Linux/macOS):**
+
+```bash
+# Linux / macOS / Git Bash
+docker run --rm postgres:16 pg_dump "postgresql://USER:PASSWORD@HOST:PORT/DB?sslmode=require" > backup_railway_$(date +%Y%m%d).sql
+
+# Windows PowerShell
+$data = Get-Date -Format "yyyyMMdd"
+docker run --rm postgres:16 pg_dump "postgresql://USER:PASSWORD@HOST:PORT/DB?sslmode=require" > "backup_railway_$data.sql"
+```
+
+**Opção B — Via Railway CLI:**
+
+```bash
+npm i -g @railway/cli
+railway login
+railway link
+# Com a variável de ambiente ou string pública do serviço Postgres:
+pg_dump "postgresql://USER:PASSWORD@HOST:PORT/DB?sslmode=require" > backup_railway.sql
+```
+
+> ⚠️ Use sempre o host/porta **públicos** do serviço Postgres no Railway (`DATABASE_PUBLIC_URL`). Endereços `*.railway.internal` só resolvem dentro da rede privada do Railway.
+
+#### 5.2 Restaurar e testar no Docker Compose local (Produção Simulada)
+
+```bash
+# 1. Subir apenas o banco limpo (sem volume antigo)
+docker compose down -v
+docker compose up -d db
+
+# 2. Restaurar o dump no container do Postgres
+# Linux / macOS / Git Bash:
+docker compose exec -T db psql -U quarkops -d quarkops < backup_railway_20261203.sql
+
+# Windows PowerShell:
+Get-Content backup_railway_20261203.sql | docker compose exec -T db psql -U quarkops -d quarkops
+
+# 3. Subir backend e frontend apontando para o banco já restaurado
+docker compose up -d --build
+```
+
+#### 5.3 Conferir se os dados subiram corretamente
+
+```bash
+# Conferir totais de registros via psql
+docker compose exec -T db psql -U quarkops -d quarkops -c "SELECT count(*) AS posts FROM api_post; SELECT count(*) AS categorias FROM api_category; SELECT count(*) AS usuarios FROM api_user;"
+
+# Aplicar migrations pendentes (se o código local estiver à frente do backup)
+docker compose exec backend python manage.py migrate
+```
+
+#### 5.4 Gerar arquivo `.sql` a partir do Railway
+
+**Opção A — Direto no console do serviço Postgres no Railway (sem instalar nada no PC):**
+
+1. No painel do Railway, abra o serviço **Postgres** e acesse o terminal/console do container.
+2. Gere o dump usando as variáveis internas do próprio container:
+
+    pg_dump -U "$POSTGRES_USER" -d "$POSTGRES_DB" > /tmp/backup.sql
+
+3. Exiba o conteúdo para copiar e salvar em um arquivo `.sql` no seu computador (ex.: `backup_railway.sql`), conferindo se há `CREATE TABLE` / `COPY` e o encerramento `-- PostgreSQL database dump complete` sem cortes nem linhas extras de prompt:
+
+    cat /tmp/backup.sql
+
+**Opção B — Via rede pública com Docker no seu PC (exige Public networking ativo no Postgres):**
+
+Na aba **Settings** do serviço **Postgres**, habilite **Public networking** para gerar host/porta públicos (ou obtenha a URL pública correspondente). Em seguida, rode no terminal da sua máquina (usando `postgres:18` para compatibilidade com Postgres 18.7):
+
+    # Linux / macOS / Git Bash
+    docker run --rm postgres:18 pg_dump "postgresql://USER:PASSWORD@HOST_PUBLICO:PORTA_PUBLICA/DB?sslmode=require" > backup_railway_$(date +%Y%m%d).sql
+
+    # Windows PowerShell
+    $data = Get-Date -Format "yyyyMMdd"
+    docker run --rm postgres:18 pg_dump "postgresql://USER:PASSWORD@HOST_PUBLICO:PORTA_PUBLICA/DB?sslmode=require" > "backup_railway_$data.sql"
+
+> ⚠️ Endereços `*.railway.internal` só funcionam dentro da rede privada do Railway. Se usar acesso público, desative-o depois de concluir o backup caso não precise deixá-lo aberto.
+
+#### 5.5 Restaurar e testar no Docker Compose local (Produção Simulada)
+
+    # 1. Subir apenas o banco limpo (sem volume antigo)
+    docker compose down -v
+    docker compose up -d db
+
+    # 2. Restaurar o dump no container do Postgres (ajuste o nome do arquivo .sql se necessário)
+    # Linux / macOS / Git Bash:
+    docker compose exec -T db psql -U quarkops -d quarkops < backup_railway.sql
+
+    # Windows PowerShell:
+    Get-Content backup_railway.sql | docker compose exec -T db psql -U quarkops -d quarkops
+
+    # 3. Subir backend e frontend apontando para o banco já restaurado
+    docker compose up -d --build
+
+#### 5.6 Conferir se os dados subiram corretamente
+
+    # Conferir totais de registros via psql
+    docker compose exec -T db psql -U quarkops -d quarkops -c "SELECT count(*) AS posts FROM api_post; SELECT count(*) AS categorias FROM api_category; SELECT count(*) AS usuarios FROM api_user;"
+
+    # Aplicar migrations pendentes (se o código local estiver à frente do backup)
+    docker compose exec backend python manage.py migrate
 
 ## 8. Rodar a aplicação localmente (Ambiente de Desenvolvimento)
 
