@@ -160,21 +160,21 @@ Este documento rastreia a atualização dos conteúdos da trilha de Python para 
 ## 📌 Módulo 10: Bibliotecas Essenciais e Utilitários
 *Foco: Automação de SO, SymPy, OpenCV, Web Scraping, GUI, Dashboards.*
 
-- [ ] **Aula 48:** Automação com `shutil`, `pathlib` e `os`
+- [x] **Aula 48:** Automação com `shutil`, `pathlib` e `os`
   * *Foco da melhoria:* Caminhos multiplataforma, cópia e movimentação de arquivos, segurança em manipulação de arquivos.
-- [ ] **Aula 49:** Computação Simbólica (`SymPy`)
+- [x] **Aula 49:** Computação Simbólica (`SymPy`)
   * *Foco da melhoria:* Símbolos vs números, resolução de equações, derivadas e integrais exatas.
-- [ ] **Aula 50:** Visualização Estatística (`Seaborn`)
+- [x] **Aula 50:** Visualização Estatística (`Seaborn`)
   * *Foco da melhoria:* Distribuição, correlação, boxplots e violin plots.
-- [ ] **Aula 51:** Visão Computacional (`OpenCV`)
+- [x] **Aula 51:** Visão Computacional (`OpenCV`)
   * *Foco da melhoria:* Matrizes de pixels, filtros (Gaussian Blur), detecção de bordas (Canny), processamento de vídeo.
-- [ ] **Aula 52:** Web Scraping (`requests`, `BeautifulSoup`)
+- [x] **Aula 52:** Web Scraping (`requests`, `BeautifulSoup`)
   * *Foco da melhoria:* **PRIORIDADE ALTA.** Consumir APIs, parsing de HTML, lidar com paginação, headers para evitar bloqueios, ética em scraping.
-- [ ] **Aula 53:** NLP (`NLTK` e `spaCy`)
+- [x] **Aula 53:** NLP (`NLTK` e `spaCy`)
   * *Foco da melhoria:* Tokenização, stopwords, lematização, Named Entity Recognition (NER).
-- [ ] **Aula 54:** Interfaces Gráficas (`Tkinter` e `PyQt`)
+- [x] **Aula 54:** Interfaces Gráficas (`Tkinter` e `PyQt`)
   * *Foco da melhoria:* Event Loop, arquitetura MVC, quando usar Tkinter vs PyQt.
-- [ ] **Aula 55:** Automação de Escritório (Excel, Word, PDF)
+- [x] **Aula 55:** Automação de Escritório (Excel, Word, PDF)
   * *Foco da melhoria:* `openpyxl`, `python-docx`, `pypdf`, automação de relatórios.
-- [ ] **Aula 56:** Dashboards (`Streamlit` e `Plotly`)
+- [x] **Aula 56:** Dashboards (`Streamlit` e `Plotly`)
   * *Foco da melhoria:* Web apps de dados, widgets interativos, deploy no Streamlit Cloud.
